@@ -11,7 +11,7 @@ _**Classes: 9**_
 * Gender
 * Person - Daughter, Father, Mother, Offspring, Parent, Son
 
-_**Object properties: 4 **_ 
+_**Object properties: 4**_ 
 * hasChild
 * hasGender
 * hasParent
@@ -27,3 +27,16 @@ _**Individuals: 2**_
 _**Nodes: 11**_
 
 _**Edges: 14**_
+
+And I had printed the Female person's name using the SPARQL Query.
+
+``PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX onturi:<http://www.semanticweb.org/nithin/ontologies/2021/2/untitled-ontology-5#>
+SELECT ?subject 
+	WHERE { ?subject onturi:hasGender onturi:Female }
+``
+
+![](https://github.com/Nithin46/KDM_ICP7/blob/main/Documents/SPARQL%20Query.png)
