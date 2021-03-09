@@ -56,3 +56,6 @@ SELECT ?subject
 ``
 
 ![](https://github.com/Nithin46/KDM_ICP7/blob/main/Documents/SPARQL%20Query.png)
+
+[### Youtube](https://youtu.be/R64GuwcqSu4)
+[### Github](https://github.com/Nithin46/KDM_ICP7)
